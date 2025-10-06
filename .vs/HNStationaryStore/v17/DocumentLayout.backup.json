@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\UserInfoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\UserInfoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ShoppingCardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\ShoppingCardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\ProductsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Views\\Product\\Detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Views\\Product\\Detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\NewsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\NewsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\MenuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\MenuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ProductController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\ProductController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ManageController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\ManageController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\IntroduceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\IntroduceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ContactController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Controllers\\ContactController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\CategoryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\CategoryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\SubCategoryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\SubCategoryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Content\\client\\vendor\\fontawesome-free\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HNStationaryStore\\HNStationaryStore\\Content\\client\\vendor\\fontawesome-free\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 205,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 211,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Views\\Product\\Detail.cshtml",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Views\\Product\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Views\\Product\\Detail.cshtml",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Views\\Product\\Detail.cshtml",
+              "ViewState": "AgIAALkAAAAAAAAAAIAwwMsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T13:41:01.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAlwKAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:40:07.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserInfoController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\UserInfoController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\UserInfoController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\UserInfoController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\UserInfoController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAowGAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:30:57.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:30:27.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:30:22.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\MenuController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:30:17.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ManageController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\ManageController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ManageController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\ManageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:30:07.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IntroduceController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\IntroduceController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\IntroduceController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\IntroduceController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\IntroduceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:30:00.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:29:53.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:29:46.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:29:29.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:19:06.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SubCategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\SubCategoryController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\SubCategoryController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\SubCategoryController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\SubCategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:18:44.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:16:12.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShoppingCardController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ShoppingCardController.cs",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Controllers\\ShoppingCardController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Controllers\\ShoppingCardController.cs",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Controllers\\ShoppingCardController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAlwJcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:48:29.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Web.config",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Web.config",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Web.config",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Web.config",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-22T07:47:34.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T03:29:11.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Content\\client\\vendor\\fontawesome-free\\package.json",
+              "RelativeDocumentMoniker": "HNStationaryStore\\HNStationaryStore\\Content\\client\\vendor\\fontawesome-free\\package.json",
+              "ToolTip": "C:\\Users\\Administrator\\Pictures\\DATN (1)\\DATN\\HNStationaryStore\\HNStationaryStore\\HNStationaryStore\\Content\\client\\vendor\\fontawesome-free\\package.json",
+              "RelativeToolTip": "HNStationaryStore\\HNStationaryStore\\Content\\client\\vendor\\fontawesome-free\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-19T03:24:01.498Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 50,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

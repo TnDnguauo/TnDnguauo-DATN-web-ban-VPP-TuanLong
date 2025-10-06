@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\HNStationaryStore",
+    "\\HNStationaryStore\\HNStationaryStore",
+    "\\HNStationaryStore\\HNStationaryStore\\Areas",
+    "\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin",
+    "\\HNStationaryStore\\HNStationaryStore\\Areas\\Admin\\Controllers",
+    "\\HNStationaryStore\\HNStationaryStore\\Controllers",
+    "\\HNStationaryStore\\HNStationaryStore\\Views",
+    "\\HNStationaryStore\\HNStationaryStore\\Views\\Product"
+  ],
+  "SelectedNode": "\\HNStationaryStore\\HNStationaryStore\\Web.config",
+  "PreviewInSolutionExplorer": false
+}
